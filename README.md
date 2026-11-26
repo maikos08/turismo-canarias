@@ -16,23 +16,12 @@ Herramientas: Jupyter en VS Code + Vega-Altair, con un entorno de conda.
 ├── registro/          ← registro de prompts, diario de decisiones, diccionario de datos
 ├── web/               ← herramienta final
 ├── entregas/          ← seguimientos, informe, presentación
-├── temario/           ← apuntes de la asignatura
 ├── environment.yml    ← requisitos del entorno de conda
 ├── .gitignore
 └── README.md
 ```
 
 Los archivos `.gitkeep` solo sirven para que Git conserve las carpetas vacías.
-
-### Temario
-
-| Archivo | Contenido |
-|---|---|
-| [tema1.md](temario/tema1.md) | Visualización de datos: introducción |
-| [tema2.md](temario/tema2.md) | Fundamentos de la visualización de datos |
-| [tema3.md](temario/tema3.md) | Percepción visual y color |
-| [tema4.md](temario/tema4.md) | Gramática de los gráficos |
-| [tema5.md](temario/tema5.md) | Interacción |
 
 ## Puesta en marcha
 
